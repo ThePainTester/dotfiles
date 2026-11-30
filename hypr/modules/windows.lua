@@ -48,3 +48,9 @@ hl.window_rule({
     float = true,
 })
 
+-- virt-viewer skip Super key
+hl.window_rule({
+    name  = "virt-viewer-no-inhibit",
+    match = { class = "^(virt-viewer)$" },
+    no_shortcuts_inhibit = true,
+})
