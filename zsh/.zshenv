@@ -28,7 +28,14 @@ export STARSHIP_CONFIG="$ZDOTDIR/starship.toml"
 
 # ---------- PATH ----------
 # Personal binaries/scripts
-export PATH="$HOME/.local/bin:$PATH"
+
+# Drop duplicate entries (keeps the first occurrence)
+typeset -U path PATH
+
+path=(
+    $HOME/.local/bin
+    $path
+)
 
 # ---------- libvirt ----------
 export LIBVIRT_DEFAULT_URI="qemu:///system"
