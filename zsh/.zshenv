@@ -27,8 +27,7 @@ export GPG_TTY=$(tty)
 export STARSHIP_CONFIG="$ZDOTDIR/starship.toml"
 
 # ---------- PATH ----------
-# Personal binaries/scripts
-
+ 
 # Drop duplicate entries (keeps the first occurrence)
 typeset -U path PATH
 
@@ -39,3 +38,7 @@ path=(
 
 # ---------- libvirt ----------
 export LIBVIRT_DEFAULT_URI="qemu:///system"
+
+# ---------- glow ----------
+export GLOW_STYLE="$HOME/.config/glow/style.json"
+export GLAMOUR_STYLE="$GLOW_STYLE"
