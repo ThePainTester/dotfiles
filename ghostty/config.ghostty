@@ -1,5 +1,9 @@
 # General
 shell-integration-features = ssh-env,ssh-terminfo
+clipboard-read = deny
+clipboard-write = allow
+clipboard-paste-protection = true
+clipboard-paste-bracketed-safe = true
 
 # Looks
 theme = Catppuccin Mocha
