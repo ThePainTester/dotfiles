@@ -38,6 +38,13 @@ vim.opt.termguicolors = true
 vim.api.nvim_create_autocmd("TextYankPost", {
     desc = "Highlight when yanking (copying) text",
     callback = function()
-        vim.hl.on_yank()
+        vim.hl.hl_op()
+    end,
+})
+
+vim.api.nvim_create_autocmd("TextPutPost", {
+    desc = "Highlight when putting (pasting) text",
+    callback = function()
+        vim.hl.hl_op()
     end,
 })
